@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+
+# Build files
+*.exe
+*.pdb
+*.idb
+*.ipch
+*.tlog
+*.log
+*.obj
+
+# CMake
+build/
